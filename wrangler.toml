@@ -1,0 +1,13 @@
+# Cloudflare Pages project configuration
+# This file is used by Wrangler CLI for local development and deployment
+
+name = "dia-industries-iot"
+compatibility_date = "2024-01-01"
+
+[build]
+  command = "npm run build"
+  output_directory = "dist"
+
+# Environment variables (add your secrets via Cloudflare dashboard)
+# [vars]
+#   API_URL = "your-api-url"
